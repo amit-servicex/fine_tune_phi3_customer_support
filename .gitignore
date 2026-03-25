@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project outputs
+outputs_v1/
+outputs_v2/
+lora_adapter_v1/
+lora_adapter_v2/
+unsloth_compiled_cache/
+
+# Training / inference caches
+.cache/
+tmp/
+logs/
+
+# Model files
+*.gguf
+*.bin
+*.safetensors
+
+# Hugging Face / ML caches
+hf_cache/
+wandb/

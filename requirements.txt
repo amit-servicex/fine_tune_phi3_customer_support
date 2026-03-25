@@ -1,0 +1,18 @@
+# Core dataframe / dataset tooling
+pandas
+datasets
+huggingface_hub>=0.34.0,<1.0
+
+# Keep Hugging Face Transformers on the 4.x line.
+# Your local error came from transformers 5.x importing torchao paths that
+# expect newer torch internals than the installed torch provides.
+transformers<5
+
+# Fine-tuning stack
+trl
+peft
+accelerate
+bitsandbytes
+
+# Unsloth from source, matching the original notebook approach
+unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
